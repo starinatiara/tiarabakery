@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Tiara Bakery — Kue Kering Rumahan Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="i-ig" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" />
+      </symbol>
+    </svg>
+
+    <!-- ===== Menu atas ===== -->
+    <nav aria-label="Navigasi utama">
+      <div class="wrap">
+        <a class="logo" href="#home">Tiara <span>Bakery</span></a>
+        <ul id="nav-menu">
+          <li><a href="#produk">Produk</a></li>
+          <li><a href="#keunggulan">Keunggulan</a></li>
+          <li><a href="#paket">Paket</a></li>
+          <li><a href="#order">Pesan</a></li>
+        </ul>
+        <div class="navr">
+          <a
+            class="btn alt ig-btn"
+            href="https://www.instagram.com/tiarabakerymadiun?dmpr=NDU4MTg1cmU4YXkw"
+            target="_blank"
+            rel="noopener"
+            aria-label="Instagram Tiara Bakery"
+            ><svg class="ig" aria-hidden="true"><use href="#i-ig" /></svg><span class="ig-label">Instagram</span></a
+          >
+          <a class="btn" href="#order">Pesan</a>
+          <button
+            type="button"
+            class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+            aria-label="Buka menu navigasi"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===== Bagian awal ===== -->
+    <header class="hero" id="home">
+      <div class="wrap">
+        <div class="htext">
+          <div class="eyebrow">Kue Kering Rumahan · Madiun</div>
+          <h1>Kue kering berkualitas dari bahan pilihan</h1>
+          <p class="lead">
+            Kami memproduksi kue kering berdasarkan pesanan, tanpa bahan pengawet, dengan pengemasan
+            yang rapi. Sesuai untuk hantaran, perayaan hari raya, acara perusahaan, maupun hidangan
+            keluarga.
+          </p>
+          <div class="pill">
+            <a href="#order">Lakukan Pemesanan</a><a href="#produk">Lihat Katalog</a>
+          </div>
+        </div>
+        <div class="hart">
+          <img
+            class="jar"
+            width="1000"
+            height="1042"
+            alt="Toples kue Tiara Bakery yang dimiringkan, dengan kue dan remahan di sekitarnya"
+            src="gambar/toples.webp"
+          />
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== Keunggulan singkat ===== -->
+    <div class="strip">
+      <div class="wrap">
+        <span><b>Tanpa Pengawet</b>Bahan pilihan</span
+        ><span><b>Dibuat By Order</b>Sesuai pesanan</span
+        ><span><b>Kemasan Aman</b>Dengan pelindung</span
+        ><a
+          class="btn"
+          href="https://www.instagram.com/tiarabakerymadiun?dmpr=NDU4MTg1cmU4YXkw"
+          target="_blank"
+          rel="noopener"
+          ><svg class="ig" aria-hidden="true"><use href="#i-ig" /></svg>Instagram</a
+        >
+      </div>
+    </div>
+
+    <!-- ===== Formulir pemesanan ===== -->
+    <section id="order">
+      <div class="wrap orderbox">
+        <div class="visual">
+          <!-- Foto di samping formulir -->
+          <img src="gambar/gambarformulir.jpg" alt="Kue kering Tiara Bakery" />
+        </div>
+        <div class="formcard">
+          <h2>Formulir Pemesanan</h2>
+          <p>Silakan lengkapi formulir berikut. Pesanan Anda akan diteruskan melalui WhatsApp.</p>
+          <form id="f">
+            <label>Nama<input id="n" required placeholder="Nama lengkap" /></label>
+            <label
+              >Produk / paket<select id="p">
+                <option>Nastar Premium</option>
+                <option>Choco Chip Cookies</option>
+                <option>Kastengel Keju</option>
+                <option>Putri Salju</option>
+                <option>Kue Kacang</option>
+                <option>Sagu Keju</option>
+                <option>Single Jar</option>
+                <option>Hampers 3 Toples</option>
+                <option>Pesanan Khusus</option>
+              </select></label
+            >
+            <label>Jumlah<input id="q" type="number" min="1" value="1" /></label>
+            <label
+              >Catatan<textarea
+                id="c"
+                rows="3"
+                placeholder="Alamat pengiriman, tanggal kebutuhan, dan keterangan lain"
+              ></textarea>
+            </label>
+            <button class="btn" type="submit" style="justify-content: center">
+              Kirim melalui WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Katalog produk ===== -->
+    <section id="produk">
+      <div class="wrap">
+        <div class="sec-h split">
+          <div>
+            <div class="eyebrow">Produk Kami</div>
+            <h2>Katalog Produk</h2>
+          </div>
+          <p>
+            Enam pilihan kue kering yang diproduksi sesuai pesanan. Harga per toples merupakan
+            contoh dan dapat disesuaikan.
+          </p>
+        </div>
+        <div class="panel">
+          <article
+            class="item"
+            data-item="Nastar Premium"
+            data-desc="Kue nastar dengan isian selai nanas buatan sendiri yang lembut."
+            data-price="Rp 85.000"
+            data-img="nastar"
+          >
+            <div class="dish">
+              <div class="photo" data-photo="nastar">
+                <img src="gambar/nastar.svg" alt="" /><span hidden>Foto Nastar Premium</span>
+              </div>
+            </div>
+            <h3>Nastar Premium</h3>
+            <p>Kue nastar dengan isian selai nanas buatan sendiri yang lembut.</p>
+            <div class="pill sm">
+              <span>Rp 85.000</span><button type="button" class="more">Detail</button>
+            </div>
+          </article>
+          <article
+            class="item"
+            data-item="Choco Chip Cookies"
+            data-desc="Kukis cokelat dengan tekstur renyah di luar dan lembut di dalam."
+            data-price="Rp 70.000"
+            data-img="choco"
+          >
+            <div class="dish">
+              <div class="photo" data-photo="choco">
+                <img src="gambar/choco.svg" alt="" /><span hidden>Foto Choco Chip Cookies</span>
+              </div>
+            </div>
+            <h3>Choco Chip Cookies</h3>
+            <p>Kukis cokelat dengan tekstur renyah di luar dan lembut di dalam.</p>
+            <div class="pill sm">
+              <span>Rp 70.000</span><button type="button" class="more">Detail</button>
+            </div>
+          </article>
+          <article
+            class="item"
+            data-item="Kastengel Keju"
+            data-desc="Kue keju gurih dengan cita rasa keju edam yang kaya."
+            data-price="Rp 90.000"
+            data-img="kastengel"
+          >
+            <div class="dish">
+              <div class="photo" data-photo="kastengel">
+                <img src="gambar/kastengel.svg" alt="" /><span hidden>Foto Kastengel Keju</span>
+              </div>
+            </div>
+            <h3>Kastengel Keju</h3>
+            <p>Kue keju gurih dengan cita rasa keju edam yang kaya.</p>
+            <div class="pill sm">
+              <span>Rp 90.000</span><button type="button" class="more">Detail</button>
+            </div>
+          </article>
+          <article
+            class="item"
+            data-item="Putri Salju"
+            data-desc="Kue bertekstur lembut dengan balutan gula halus."
+            data-price="Rp 75.000"
+            data-img="salju"
+          >
+            <div class="dish">
+              <div class="photo" data-photo="salju">
+                <img src="gambar/salju.svg" alt="" /><span hidden>Foto Putri Salju</span>
+              </div>
+            </div>
+            <h3>Putri Salju</h3>
+            <p>Kue bertekstur lembut dengan balutan gula halus.</p>
+            <div class="pill sm">
+              <span>Rp 75.000</span><button type="button" class="more">Detail</button>
+            </div>
+          </article>
+          <article
+            class="item"
+            data-item="Kue Kacang"
+            data-desc="Kue gurih dengan aroma kacang sangrai."
+            data-price="Rp 65.000"
+            data-img="kacang"
+          >
+            <div class="dish">
+              <div class="photo" data-photo="kacang">
+                <img src="gambar/kacang.svg" alt="" /><span hidden>Foto Kue Kacang</span>
+              </div>
+            </div>
+            <h3>Kue Kacang</h3>
+            <p>Kue gurih dengan aroma kacang sangrai.</p>
+            <div class="pill sm">
+              <span>Rp 65.000</span><button type="button" class="more">Detail</button>
+            </div>
+          </article>
+          <article
+            class="item"
+            data-item="Sagu Keju"
+            data-desc="Kue bertekstur lumer dengan aroma keju yang khas."
+            data-price="Rp 80.000"
+            data-img="sagu"
+          >
+            <div class="dish">
+              <div class="photo" data-photo="sagu">
+                <img src="gambar/sagu.svg" alt="" /><span hidden>Foto Sagu Keju</span>
+              </div>
+            </div>
+            <h3>Sagu Keju</h3>
+            <p>Kue bertekstur lumer dengan aroma keju yang khas.</p>
+            <div class="pill sm">
+              <span>Rp 80.000</span><button type="button" class="more">Detail</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Keunggulan ===== -->
+    <section id="keunggulan">
+      <div class="wrap">
+        <div class="sec-h">
+          <div class="eyebrow">Keunggulan</div>
+          <h2>Komitmen Kami terhadap Kualitas</h2>
+        </div>
+        <div class="why">
+          <div>
+            <div class="n">1</div>
+            <h3>Bahan pilihan</h3>
+            <p>Menggunakan mentega, tepung, keju, dan cokelat berkualitas.</p>
+          </div>
+          <div>
+            <div class="n">2</div>
+            <h3>Dibuat By Order</h3>
+            <p>Diproduksi sesuai pesanan sehingga kesegaran terjaga.</p>
+          </div>
+          <div>
+            <div class="n">3</div>
+            <h3>Tanpa pengawet</h3>
+            <p>Daya simpan sekitar satu bulan dalam toples tertutup.</p>
+          </div>
+          <div>
+            <div class="n">4</div>
+            <h3>Kemasan rapi</h3>
+            <p>Tersedia toples dan kotak hantaran, dikirim dengan pelindung gelembung.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Paket hantaran ===== -->
+    <section id="paket" class="alt-bg">
+      <div class="wrap">
+        <div class="sec-h">
+          <div class="eyebrow">Paket Hantaran</div>
+          <h2>Pilihan Paket</h2>
+          <p>Harga merupakan contoh. Harga akhir menyesuaikan pesanan.</p>
+        </div>
+        <div class="grid">
+          <div class="card pkg">
+            <div class="eyebrow">Personal</div>
+            <h3>Single Jar</h3>
+            <div class="big">Rp 65rb+</div>
+            <ul>
+              <li>1 toples pilihan</li>
+              <li>Kemasan standar</li>
+              <li>Kartu ucapan</li>
+            </ul>
+            <a class="btn alt" href="#order" data-pkg="Single Jar">Pilih Paket</a>
+          </div>
+          <div class="card pkg hot">
+            <span class="badge">PALING DIMINATI</span>
+            <div class="eyebrow">Keluarga</div>
+            <h3>Hampers 3 Toples</h3>
+            <div class="big">Rp 210rb</div>
+            <ul>
+              <li>3 toples sesuai pilihan</li>
+              <li>Kotak hantaran premium</li>
+              <li>Kartu ucapan dan pita</li>
+            </ul>
+            <a class="btn" href="#order" data-pkg="Hampers 3 Toples">Pilih Paket</a>
+          </div>
+          <div class="card pkg">
+            <div class="eyebrow">Acara dan kantor</div>
+            <h3>Pesanan Khusus</h3>
+            <div class="big">Hubungi kami</div>
+            <ul>
+              <li>Jumlah fleksibel</li>
+              <li>Label dan kemasan khusus</li>
+              <li>Cocok untuk acara besar</li>
+            </ul>
+            <a class="btn alt" href="#order" data-pkg="Pesanan Khusus">Konsultasikan</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Instagram ===== -->
+    <section style="padding-top: 0">
+      <div class="wrap">
+        <div class="igbox">
+          <div class="eyebrow">Media Sosial</div>
+          <h2>Ikuti Informasi Terbaru Kami</h2>
+          <p>
+            Informasi produk, ulasan pelanggan, dan jadwal pra-pemesanan kami sampaikan melalui
+            Instagram.
+          </p>
+          <a
+            class="btn"
+            href="https://www.instagram.com/tiarabakerymadiun?dmpr=NDU4MTg1cmU4YXkw"
+            target="_blank"
+            rel="noopener"
+            ><svg class="ig" aria-hidden="true"><use href="#i-ig" /></svg>Kunjungi Instagram Kami</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Bagian bawah ===== -->
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Tiara Bakery · Madiun, Jawa Timur</span>
+        <span
+          ><a
+            href="https://www.instagram.com/tiarabakerymadiun?dmpr=NDU4MTg1cmU4YXkw"
+            target="_blank"
+            rel="noopener"
+            >Instagram</a
+          >
+          · <a href="#order">Pesan</a></span
+        >
+      </div>
+    </footer>
+
+    <!-- ===== Jendela detail produk ===== -->
+    <dialog id="m" aria-labelledby="mt">
+      <button type="button" class="close" aria-label="Tutup">&times;</button>
+      <div class="photo" id="mi"></div>
+      <div class="mbody">
+        <h3 id="mt"></h3>
+        <p id="md"></p>
+        <span class="price" id="mp"></span>
+        <p>Daya simpan sekitar satu bulan dalam toples tertutup.</p>
+        <label>Jumlah toples<input id="mq" type="number" min="1" value="1" /></label>
+        <button type="button" class="btn" id="mo">Pesan Produk Ini</button>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
